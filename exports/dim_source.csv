@@ -1,0 +1,9 @@
+source_id,source,source_group
+1,Coal,Fossil
+2,Gas,Fossil
+3,Oil,Fossil
+4,Nuclear,Low-carbon (non-renewable)
+5,Wind,Renewable
+6,Solar,Renewable
+7,Hydro,Renewable
+8,Biofuel,Renewable

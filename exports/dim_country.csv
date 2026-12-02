@@ -1,0 +1,11 @@
+country_id,country,iso_code,is_focus
+1,Austria,AUT,0
+2,Denmark,DNK,0
+3,France,FRA,0
+4,Germany,DEU,1
+5,Italy,ITA,0
+6,Netherlands,NLD,0
+7,Poland,POL,0
+8,Spain,ESP,0
+9,Sweden,SWE,0
+10,United Kingdom,GBR,0
